@@ -1,8 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google-site-verification" content="DUYHLwNi0xJm3QBRYlJdZHuJvVo6udcG6nS8lN82Qik" />
 <title>Computer Laboratory Student Attendance Monitoring System</title>
 <style>
 :root{--purple:#5145d8;--navy:#22263f;--panel:#4a4b5d;--green:#79c96b;--white:#fff;--muted:#d8d9e2;--line:rgba(255,255,255,.12);font-family:Arial,Helvetica,sans-serif}
